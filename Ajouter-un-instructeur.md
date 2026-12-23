@@ -4,26 +4,26 @@
 
 ![la liste des instructeurs, avec expand all et add item](images/14-liste-instructeurs.jpg)
 
-Chaque ligne est une fiche, repliée sur le nom. **« expand all »** les ouvre toutes d'un coup, la poignée à points les réordonne, et **« add item »** en ajoute une.
+Chaque instructeur a sa ligne, repliée sur son nom. **« expand all »** ouvre toutes les lignes d'un coup, la poignée à points les réordonne, et **« add item »** en ajoute une.
 
-## 2. Remplis la fiche
+## 2. Remplis la ligne
 
-Clique une fiche pour l'ouvrir. Elle a quatre champs :
+Clique une ligne pour l'ouvrir. Elle a quatre champs :
 
-![une fiche d'instructeur : nom, portrait, crédit photo, biographie](images/15-fiche-instructeur.jpg)
+![un instructeur ouvert : nom, portrait, crédit photo, biographie](images/15-fiche-instructeur.jpg)
 
 - **Nom** ;
-- **Portrait** : envoie la photo ou choisis-la dans la bibliothèque ;
+- **Portrait** : une photo, envoyée ou choisie dans la bibliothèque ;
 - **Crédit photo** : le nom du photographe ;
 - **Biographie** : le texte de présentation.
 
-![la suite de la fiche : crédit photo et biographie](images/16-credit-bio.jpg)
+![la suite : crédit photo et biographie](images/16-credit-bio.jpg)
 
-Pour une nouvelle fiche, **« add item »** puis déplie-la : elle est vide, avec les mêmes champs.
+Une nouvelle ligne s'ajoute avec **« add item »** : elle arrive vide, avec les mêmes champs.
 
-![une nouvelle fiche vide : nom, portrait, crédit photo, biographie](images/17-nouvelle-fiche.jpg)
+![une nouvelle ligne vide : nom, portrait, crédit photo, biographie](images/17-nouvelle-fiche.jpg)
 
-Pour le portrait, nomme le fichier `portrait-<nom>.jpg` (par exemple `portrait-jerome-vigeant.jpg`) : le site reconnaît ce nom et l'affiche au format portrait. Les boutons **« upload »** et **« select »** servent à envoyer la photo ou à en choisir une déjà publiée.
+Pour le portrait, n'importe quel nom de fichier `.jpg` fait l'affaire : sur cette page, le site affiche la photo en portrait de toute façon. Les boutons **« upload »** et **« select »** envoient une photo ou en choisissent une déjà dans la bibliothèque — celle de la [page des photos](Changer-ou-ajouter-une-photo), avec sa règle : aucune photo de mineur.
 
 ## 3. Enregistre et vérifie
 

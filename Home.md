@@ -1,4 +1,4 @@
-Ce wiki explique comment mettre à jour les pages du site du club dans **Pages CMS**. Une page par tâche, deux ou trois minutes chacune. Aucune connaissance technique n'est demandée.
+Ce wiki explique comment mettre à jour les pages du site du club avec **Pages CMS**. Une page par tâche, deux ou trois minutes chacune, sans rien connaître à la technique.
 
 ## Ce que tu veux faire
 
@@ -8,29 +8,29 @@ Ce wiki explique comment mettre à jour les pages du site du club dans **Pages C
 | Remplacer ou ajouter une photo | [Changer ou ajouter une photo](Changer-ou-ajouter-une-photo) |
 | Changer un tarif, un horaire, une adresse | [Mettre à jour un horaire, un lieu ou un tarif](Mettre-à-jour-un-horaire-un-lieu-un-tarif) |
 | Ajouter ou corriger un instructeur | [Ajouter un instructeur](Ajouter-un-instructeur) |
-| Tu ne trouves pas un bouton, ou rien ne bouge | [Si quelque chose ne marche pas](Si-quelque-chose-ne-marche-pas) |
+| Un bouton a disparu, ou rien ne bouge sur le site | [Si quelque chose ne marche pas](Si-quelque-chose-ne-marche-pas) |
 
 Première fois ? Commence par [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS).
 
 ## Les trois réflexes
 
-1. **Tu enregistres** avec le bouton **« save »**, en haut à droite. Tant que tu n'as pas cliqué, rien n'est publié.
-2. **Tu attends quelques minutes** : le site se reconstruit tout seul après chaque enregistrement.
-3. **Tu regardes la vraie page** sur le site. C'est elle qui dit si c'est réussi.
+1. **Enregistre** avec le bouton **« save »**, en haut à droite. Tant que tu n'as pas cliqué, rien n'est publié.
+2. **Attends quelques minutes** : le site se reconstruit tout seul après chaque enregistrement.
+3. **Regarde la vraie page** sur le site. C'est elle qui dit si c'est réussi.
 
-Se tromper ne casse rien. Le site garde l'ancienne version tant que la nouvelle n'est pas acceptée, et une modification se corrige en réécrivant le bon texte.
+Se tromper ne casse rien : si la nouvelle version est refusée, l'ancienne reste en ligne. Et une modification se corrige en réécrivant le bon texte.
 
-## La langue des boutons
+## Les mots de l'outil
 
-Les titres, les libellés et les champs de Pages CMS sont en français : ce sont les nôtres. Les boutons de l'outil, eux, restent en anglais — « save », « expand all », « add item ». Ce wiki les nomme comme ils s'affichent à l'écran.
+Les noms de nos pages et de nos champs sont en français : ce sont les nôtres. Le reste de Pages CMS — le menu, les boutons — est en anglais (« save », « expand all », « add item »). Ce wiki nomme chaque bouton comme il s'affiche à l'écran.
 
 ## Ce que Pages CMS ne fait pas
 
-On ne crée pas, on ne renomme pas et on ne supprime pas de page depuis Pages CMS. Une nouvelle page du site demande l'aide d'un développeur du club.
+Pas de nouvelle page, pas de page renommée, pas de page supprimée depuis Pages CMS : les pages du site et leurs adresses sont décidées dans le code. Ça se demande à un développeur du club.
 
 ## Avoir accès
 
-L'accès s'obtient par invitation : demande à quelqu'un du club de t'inviter avec le courriel avec lequel tu veux te connecter. Tu reçois un lien par courriel, tu te connectes avec ce courriel-là. Pas de compte GitHub à créer.
+Demande à quelqu'un du club de t'inviter, avec le courriel avec lequel tu veux te connecter. Tu reçois un lien, tu te connectes avec ce courriel-là : pas de compte GitHub à créer.
 
 ---
 
