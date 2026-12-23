@@ -2,11 +2,11 @@ Corriger une faute, réécrire un paragraphe, changer un titre : c'est le même 
 
 ## 1. Ouvre la page du site
 
-Dans la colonne de gauche, clique le nom de la page à changer — par exemple **Épée longue**. C'est le nom de la page sur le site.
+Dans la colonne de gauche, clique le nom de la page à changer — par exemple **Livres**. C'est le nom de la page sur le site.
 
 ## 2. Écris ton texte
 
-![le champ Contenu, avec ses deux onglets Editor et Source](images/04-contenu.jpg)
+![le champ Contenu, avec ses onglets Editor et Source, et le texte de la page](images/04-contenu.jpg)
 
 - **Titre** : le grand titre de la page.
 - **Contenu** (parfois appelé « Introduction ») : le texte principal, qui se modifie comme dans un traitement de texte.
