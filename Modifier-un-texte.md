@@ -8,7 +8,7 @@ Dans la colonne de gauche, clique le nom de la page à changer — par exemple *
 
 ![le champ Contenu, avec ses deux onglets Editor et Source](images/04-contenu.jpg)
 
-- **Titre** : le grand titre de la page.
+- **Titre** : le grand titre de la page, et le titre que montrent Google et les liens partagés.
 - **Contenu** (parfois appelé « Introduction ») : le texte principal, qui se modifie comme dans un traitement de texte.
 - Les onglets **Editor** et **Source** montrent le même texte de deux façons. Reste sur **Editor**.
 - Les **Cartes**, plus bas : chacune a un **Intertitre** et un **Contenu** — sur quelques pages, une carte a d'autres champs, comme la session qu'elle suit dans [Horaires et tarifs](Mettre-à-jour-un-horaire-un-lieu-un-tarif). Clique-en une pour l'ouvrir, modifie-la, puis referme-la.

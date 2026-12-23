@@ -1,5 +1,11 @@
 Ce wiki explique comment mettre à jour les pages du site du club avec [Pages CMS](https://pagescms.org/).
 
+## Ce qui se lit, ce qui décrit la page
+
+Une page du site a deux sortes de choses. **Ce que les visiteurs lisent** : le texte, les cartes, les photos. Et **ce qui la décrit ailleurs** : le **Titre**, qui est aussi le grand titre de la page, et la **Description**, qui ne s'affiche jamais sur le site — c'est la phrase que montrent Google et un lien partagé sur Facebook, Slack ou Discord.
+
+Les deux se changent au même endroit, dans le formulaire de la page. [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS) montre lequel est lequel.
+
 ## Ce que tu veux faire
 
 | Ce que tu veux faire | La page à ouvrir |

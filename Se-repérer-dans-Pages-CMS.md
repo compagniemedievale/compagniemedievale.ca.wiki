@@ -19,13 +19,18 @@ Nos pages sont rangées là, en quatre groupes qu'un clic ouvre :
 
 En dessous, **Photos du club** est la bibliothèque d'images. Le bloc **Admin** sert à gérer le projet : il ne te concerne pas.
 
-## Une page ouverte
+## Ce qui se lit, ce qui décrit la page
 
-![une page ouverte : le fil d'Ariane, le champ Titre, le champ Contenu, le bouton save](images/02-page-ouverte.jpg)
+![une page ouverte : le fil d'Ariane, le champ Titre, la Description, le champ Contenu, le bouton save](images/02-page-ouverte.jpg)
 
 En haut, le **fil d'Ariane** dit où tu es : `Le club › Editing "Équipe"`. À sa droite, le menu de langue et le bouton **« save »**, qui enregistre.
 
-En dessous viennent les champs : le **titre** (celui qui s'affiche sur le site, pas le nom dans le menu), la **description** (elle sert aux résultats de recherche et aux partages ; elle ne s'affiche pas sur la page), puis le **contenu** et les **cartes**.
+Les premiers champs décrivent la page pour Google et pour les liens partagés :
+
+- **Titre** : le grand titre en haut de la page. C'est aussi le titre qui s'affiche dans les résultats de recherche et dans un lien partagé.
+- **Description (référencement)** : une ou deux phrases sur ce que la page contient. Elles ne s'affichent pas sur la page du site : c'est ce que Google et un lien partagé montrent sous le titre. Laissée vide, la page reprend la description du site.
+
+Puis viennent **Contenu** et les **Cartes** : ce que les visiteurs lisent. Sur quelques pages, le formulaire a plus de champs — les instructeurs sur Équipe, les sessions, les lieux et les tarifs sur Horaire des sessions.
 
 Un champ avec le badge rose **« required »** est obligatoire : s'il est vide, l'enregistrement est refusé.
 
