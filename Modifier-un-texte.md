@@ -11,7 +11,7 @@ Dans la colonne de gauche, clique le nom de la page à changer — par exemple *
 - **Titre** : le grand titre de la page.
 - **Contenu** (parfois appelé « Introduction ») : le texte principal, qui se modifie comme dans un traitement de texte.
 - Les onglets **Editor** et **Source** montrent le même texte de deux façons. Reste sur **Editor**.
-- Les **Cartes**, plus bas : chacune a un **Intertitre** et un **Contenu**. Clique-en une pour l'ouvrir, modifie-la, puis referme-la.
+- Les **Cartes**, plus bas : chacune a un **Intertitre** et un **Contenu** — sur quelques pages, une carte a d'autres champs, comme la session qu'elle suit dans [Horaires et tarifs](Mettre-à-jour-un-horaire-un-lieu-un-tarif). Clique-en une pour l'ouvrir, modifie-la, puis referme-la.
 
 ![une carte ouverte : un Intertitre et son Contenu](images/05-carte.jpg)
 
