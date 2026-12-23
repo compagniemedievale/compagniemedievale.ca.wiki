@@ -1,4 +1,4 @@
-Ce wiki explique comment mettre à jour les pages du site du club avec **Pages CMS**. Une page par tâche, deux ou trois minutes chacune, sans rien connaître à la technique.
+Ce wiki explique comment mettre à jour les pages du site du club avec [Pages CMS](https://pagescms.org/).
 
 ## Ce que tu veux faire
 
@@ -19,10 +19,6 @@ Première fois ? Commence par [Se repérer dans Pages CMS](Se-repérer-dans-Page
 3. **Regarde la vraie page** sur le site. C'est elle qui dit si c'est réussi.
 
 Se tromper ne casse rien : si la nouvelle version est refusée, l'ancienne reste en ligne. Et une modification se corrige en réécrivant le bon texte.
-
-## Les mots de l'outil
-
-Les noms de nos pages et de nos champs sont en français : ce sont les nôtres. Le reste de Pages CMS — le menu, les boutons — est en anglais (« save », « expand all », « add item »). Ce wiki nomme chaque bouton comme il s'affiche à l'écran.
 
 ## Ce que Pages CMS ne fait pas
 
