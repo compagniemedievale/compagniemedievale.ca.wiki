@@ -1,12 +1,14 @@
 Ce wiki explique comment mettre à jour les pages du site du club avec [Pages CMS](https://pagescms.org/).
 
-## Une page, et les données du club
+## Page et/ou métadata?
 
-Une page du site, c'est ce que tu écris pour elle : son texte, ses cartes, ses photos. À côté, le club a des **données écrites une seule fois et reprises par plusieurs pages** : les sessions et leurs horaires, les lieux de pratique, les tarifs.
+Une page du site, c'est son texte, ses cartes, ses photos. À côté, on a aussi des **données écrites une seule fois et réutilisées par plusieurs pages** : les sessions et leurs horaires, les lieux de pratique, les tarifs.
 
-Elles se règlent dans **Site & données → Horaire des sessions**, et ce que tu y écris s'affiche sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs. [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS) montre l'écran ; [Mettre à jour un horaire, un lieu ou un tarif](Mettre-à-jour-un-horaire-un-lieu-un-tarif) s'occupe de ces données. Le reste se fait sur l'écran de chaque page.
+Les données se règlent dans **Site & données → Horaire des sessions**, et ce que tu y écris s'affiche sur l'accueil, dans le pied de page, sur la page *Contact* et sur la page *Horaires et tarifs*. Le contenu des pages s'édite sur l'éditeur de chaque page.
 
 ## Ce que tu veux faire
+
+Première fois ? Commence par [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS).
 
 | Ce que tu veux faire | La page à ouvrir |
 | --- | --- |
@@ -16,15 +18,13 @@ Elles se règlent dans **Site & données → Horaire des sessions**, et ce que t
 | Ajouter ou corriger un instructeur | [Ajouter un instructeur](Ajouter-un-instructeur) |
 | Un bouton a disparu, ou rien ne bouge sur le site | [Si quelque chose ne marche pas](Si-quelque-chose-ne-marche-pas) |
 
-Première fois ? Commence par [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS).
-
-## Les trois réflexes
+## Trois réflexes
 
 1. **Enregistre** avec le bouton **« save »**, en haut à droite. Tant que tu n'as pas cliqué, rien n'est publié.
-2. **Attends quelques minutes** : le site se reconstruit tout seul après chaque enregistrement.
-3. **Regarde la vraie page** sur le site. C'est elle qui dit si c'est réussi.
+2. **Attends quelques minutes** : le site se redéploie tout seul après chaque enregistrement.
+3. **Regarde la vraie page** sur le site. Si elle change, c'est réussi!
 
-Se tromper ne casse rien : si la nouvelle version est refusée, l'ancienne reste en ligne. Et une modification se corrige en réécrivant le bon texte.
+Se tromper ne casse rien : si la nouvelle version est refusée, l'ancienne reste en ligne.
 
 ## Ce que Pages CMS ne fait pas
 
@@ -32,7 +32,7 @@ Pas de nouvelle page, pas de page renommée, pas de page supprimée depuis Pages
 
 ## Avoir accès
 
-Demande à quelqu'un du club de t'inviter, avec le courriel avec lequel tu veux te connecter. Tu reçois un lien, tu te connectes avec ce courriel-là : pas de compte GitHub à créer.
+Demande à un administrateur du compte Github, donne nous le courriel avec lequel tu veux te connecter. On va t'envoyer un lien, tu te connectes avec ce courriel-là : pas besoin d'un compte GitHub.
 
 ---
 
