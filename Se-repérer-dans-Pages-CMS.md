@@ -19,20 +19,15 @@ Nos pages sont rangées là, en quatre groupes qu'un clic ouvre :
 
 En dessous, **Photos du club** est la bibliothèque d'images. Le bloc **Admin** sert à gérer le projet : il ne te concerne pas.
 
-## Ce qui se lit, ce qui décrit la page
+## Une page ouverte
 
-![une page ouverte : le fil d'Ariane, le champ Titre, la Description, le champ Contenu, le bouton save](images/02-page-ouverte.jpg)
+![une page ouverte : le fil d'Ariane, le champ Titre, le champ Description, le champ Contenu, le bouton save](images/02-page-ouverte.jpg)
 
 En haut, le **fil d'Ariane** dit où tu es : `Le club › Editing "Équipe"`. À sa droite, le menu de langue et le bouton **« save »**, qui enregistre.
 
-Les premiers champs décrivent la page pour Google et pour les liens partagés :
+En dessous viennent les champs de la page : le **Titre**, la **Description (référencement)**, puis le **Contenu** et les **Cartes**. Ce qui s'écrit là n'est que pour cette page-là. Un champ avec le badge rose **« required »** est obligatoire : s'il est vide, l'enregistrement est refusé.
 
-- **Titre** : le grand titre en haut de la page. C'est aussi le titre qui s'affiche dans les résultats de recherche et dans un lien partagé.
-- **Description (référencement)** : une ou deux phrases sur ce que la page contient. Elles ne s'affichent pas sur la page du site : c'est ce que Google et un lien partagé montrent sous le titre. Laissée vide, la page reprend la description du site.
-
-Puis viennent **Contenu** et les **Cartes** : ce que les visiteurs lisent. Sur quelques pages, le formulaire a plus de champs — les instructeurs sur Équipe, les sessions, les lieux et les tarifs sur Horaire des sessions.
-
-Un champ avec le badge rose **« required »** est obligatoire : s'il est vide, l'enregistrement est refusé.
+Quelques pages ont plus de champs : les instructeurs sur Équipe, par exemple. Et d'autres puisent dans les **données du club** — les sessions, les lieux et les tarifs qui s'affichent sur Horaires et tarifs se règlent une seule fois, dans **Horaire des sessions** : voir [Mettre à jour un horaire, un lieu ou un tarif](Mettre-à-jour-un-horaire-un-lieu-un-tarif).
 
 ## La langue : reste sur « French »
 
