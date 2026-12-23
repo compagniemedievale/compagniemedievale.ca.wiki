@@ -4,7 +4,7 @@ Ce wiki explique comment mettre à jour les pages du site du club avec [Pages CM
 
 Une page du site, c'est ce que tu écris pour elle : son texte, ses cartes, ses photos. À côté, le club a des **données écrites une seule fois et reprises par plusieurs pages** : les sessions et leurs horaires, les lieux de pratique, les tarifs.
 
-Elles se règlent dans **Site & données → Horaire des sessions**, et ce que tu y écris s'affiche sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs. [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS) montre l'écran ; [Mettre à jour un horaire, un lieu ou un tarif](Mettre-à-jour-un-horaire-un-lieu-un-tarif) s'occupe de ces données.
+Elles se règlent dans **Site & données → Horaire des sessions**, et ce que tu y écris s'affiche sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs. [Se repérer dans Pages CMS](Se-repérer-dans-Pages-CMS) montre l'écran ; [Mettre à jour un horaire, un lieu ou un tarif](Mettre-à-jour-un-horaire-un-lieu-un-tarif) s'occupe de ces données. Le reste se fait sur l'écran de chaque page.
 
 ## Ce que tu veux faire
 
