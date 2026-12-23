@@ -28,9 +28,7 @@ Et ne supprime pas une photo de la bibliothèque : une page qui l'utilise ne pou
 
 Sur un champ d'image — le **Portrait** d'un instructeur, par exemple — deux boutons : **« upload »** pour envoyer une nouvelle photo, **« select »** pour en choisir une déjà dans la bibliothèque.
 
-Pour le portrait d'un instructeur (page **Équipe**), le nom du fichier ne change rien : le site l'affiche en portrait de toute façon. Pense au **Crédit photo** juste en dessous (le nom du photographe).
-
-Le préfixe `portrait-` sert pour les photos posées dans le texte d'une page : là, le site montre en carte portrait, plus étroite, une photo nommée `portrait-<nom>.jpg` ; tout autre nom s'affiche en grande carte de scène.
+C'est le champ où va la photo qui décide de son affichage : dans **Portrait** (page **Équipe**), elle devient une carte portrait ; posée dans le texte d'une page (« Contenu »), c'est une grande carte, avec sa légende en dessous. Le nom du fichier n'y change rien. Pense au **Crédit photo** juste en dessous du portrait (le nom du photographe).
 
 Puis **« save »**, quelques minutes, et regarde la page sur le site.
 

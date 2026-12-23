@@ -23,7 +23,7 @@ Une nouvelle ligne s'ajoute avec **« add item »** : elle arrive vide, avec les
 
 ![une nouvelle ligne vide : le champ Nom, puis le champ Portrait avec ses boutons select et upload](images/08-portrait-televerser.jpg)
 
-Pour le portrait, n'importe quel nom de fichier `.jpg` fait l'affaire : sur cette page, le site affiche la photo en portrait de toute façon. Les boutons **« upload »** et **« select »** envoient une photo ou en choisissent une déjà dans la bibliothèque — celle de la [page des photos](Changer-ou-ajouter-une-photo), avec sa règle : aucune photo de mineur.
+Pour le portrait, une photo JPEG suffit : dans ce champ, le site l'affiche en portrait. Les boutons **« upload »** et **« select »** envoient une photo ou en choisissent une déjà dans la bibliothèque — celle de la [page des photos](Changer-ou-ajouter-une-photo), avec sa règle : aucune photo de mineur.
 
 ## 3. Enregistre et vérifie
 
