@@ -8,23 +8,14 @@ Les jours, heures, lieux et prix du club se règlent au même endroit : « Horai
 
 ![une session ouverte : premier jour, dernier jour, créneaux](images/09-session.jpg)
 
-Le club a deux sessions : la régulière et l'été. Chacune a ses dates — **Premier jour** et **Dernier jour** — et ce sont elles qui décident laquelle s'affiche : le passage à l'horaire d'été se fait tout seul le jour venu, tu n'as rien à changer.
+Le club a deux sessions : la **Session régulière (automne–printemps)** et l'**Été**. Dans la liste, chacune s'affiche avec ses dates — **Premier jour** et **Dernier jour** — et ce sont elles qui décident laquelle s'affiche sur le site : le passage à l'horaire d'été se fait tout seul le jour venu, tu n'as rien à changer.
 
 Dans **Créneaux**, une ligne par cours :
 
-![les créneaux : jour, début, fin, lieu](images/10-creneaux.jpg)
+![les créneaux : début, fin, lieu](images/10-creneaux.jpg)
 
 - **Jour**, **Début** et **Fin** (heures au format 24 h : `20:00`) ;
-- **Lieu**, choisi dans la liste des lieux du club.
-
-### Ce que ces choix relient
-
-Deux champs se choisissent dans une liste au lieu de s'écrire, et ces choix relient les morceaux du club entre eux.
-
-- **Le lieu d'un créneau** se choisit parmi les lieux du club. L'adresse s'écrit donc une seule fois, dans **Lieux de pratique** : la corriger met à jour tous les créneaux qui choisissent ce lieu — sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs.
-- **La session d'une carte** de la page Horaires et tarifs se choisit parmi les sessions du club (la régulière, l'été). La carte reprend alors les heures, les lieux et les tarifs de cette session.
-
-Le nom qui apparaît dans ces listes est le nom du lieu ou de la session : c'est lui qui fait le lien. Pour un lieu, corrige le **Nom complet**, l'**Adresse**, la **Saison** ou le **Comment s'y rendre** ; ne change pas son nom dans la liste, sinon les créneaux qui le choisissent perdent leur lieu.
+- **Lieu**, choisi dans la liste des lieux de pratique.
 
 ### Les tarifs
 
@@ -40,9 +31,22 @@ Le prix s'écrit ici une seule fois : l'accueil et la page Horaires et tarifs le
 
 ### Les lieux
 
-![un lieu ouvert : adresse, saison, comment s'y rendre](images/11-lieu.jpg)
+![un lieu ouvert : son identifiant, son nom complet](images/11-lieu.jpg)
 
-Plus bas, **Lieux de pratique** : le **Nom complet**, le **Nom court** (celui des bandeaux et du pied de page), l'**Adresse**, la **Saison** et **Comment s'y rendre** (affiché sur la page Contact). Le lien vers la carte se fabrique tout seul à partir de l'adresse.
+Plus bas, **Lieux de pratique** : chaque lieu a ses renseignements — le **Nom complet**, le **Nom court** (celui des bandeaux et du pied de page), l'**Adresse**, la **Saison** et le **Comment s'y rendre** (affiché sur la page Contact). Le lien vers la carte se fabrique tout seul à partir de l'adresse.
+
+![la suite d'un lieu : adresse, saison, comment s'y rendre](images/11-lieu-adresse.jpg)
+
+En haut de chaque lieu, **Identifiant du lieu** dit à quel lieu de la liste ces renseignements s'appliquent : n'y touche pas.
+
+### Ce que ces choix relient
+
+Deux champs se choisissent dans une liste au lieu de s'écrire, et ces choix relient les morceaux du club entre eux.
+
+- **Le lieu d'un créneau** se choisit dans la liste des lieux de pratique, par son nom : « Gymnase de la paroisse St-Brendan », « Parc du Père Marquette ». L'adresse s'écrit donc une seule fois, sur le lieu : la corriger met à jour tous les créneaux de ce lieu — sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs.
+- **La session d'une carte** de la page Horaires et tarifs se choisit dans la liste des sessions : la régulière ou l'été. La carte reprend alors les heures, les lieux et les tarifs de cette session.
+
+Pour corriger un lieu, modifie son **Nom complet**, son **Adresse**, sa **Saison** ou son **Comment s'y rendre** : les créneaux de ce lieu suivent tout seuls.
 
 ## La page Horaires & tarifs
 
