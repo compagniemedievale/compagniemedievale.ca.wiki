@@ -12,7 +12,7 @@ L'adresse de la fenêtre ressemble toujours à `app.pagescms.org/github/compagni
 
 Nos pages sont rangées là, en quatre groupes qu'un clic ouvre :
 
-- **Site & données** : l'accueil, la mise en page, et l'horaire des sessions (les jours, heures et lieux de pratique) ;
+- **Site & données** : l'accueil, la mise en page, et l'horaire des sessions (les jours, heures, lieux et tarifs de pratique) ;
 - **Cours & disciplines** ;
 - **Le club** : l'équipe, les horaires et tarifs, les inscriptions, le contact, les liens ;
 - **S'équiper & lire**.

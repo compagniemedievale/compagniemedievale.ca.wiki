@@ -1,8 +1,8 @@
-Les jours, heures et lieux de pratique se changent à un endroit, et le prix à un autre. C'est le seul piège de cette page.
+Les jours, heures, lieux et prix du club se règlent au même endroit : « Horaire des sessions ». Ce que tu écris là s'affiche sur l'accueil, dans le pied de page, sur la page Contact et sur la page Horaires et tarifs.
 
-## Les jours, heures et lieux : « Horaire des sessions »
+## « Horaire des sessions »
 
-**Site & données → Horaire des sessions**. Ce que tu écris là s'affiche à plusieurs endroits du site : la ligne d'horaires de l'accueil, le pied de page, la page Contact et la page Horaires et tarifs.
+**Site & données → Horaire des sessions**. Ce n'est pas une page du site : c'est là que le site prend ses horaires, ses lieux et ses prix.
 
 ### Les sessions
 
@@ -17,27 +17,39 @@ Dans **Créneaux**, une ligne par cours :
 - **Jour**, **Début** et **Fin** (heures au format 24 h : `20:00`) ;
 - **Lieu**, choisi dans une liste.
 
+### Les tarifs
+
+Plus bas dans la session, la liste **Tarifs** : une ligne par prix, trois champs.
+
+![une ligne de tarif : libellé, montant, durée abrégée](images/12-session-tarifs.jpg)
+
+- **Libellé** : la ligne sans son montant — « Session complète de 12 semaines » ;
+- **Montant ($)** : le nombre seul, `150` (le site écrit « 150 $ ») ;
+- **Durée abrégée (accueil)** : sur une seule ligne par session, la durée qui suit le montant sur l'accueil — « 12 sem. » (l'été, « 3 mois »).
+
+Le prix s'écrit ici une seule fois : l'accueil et la page Horaires et tarifs le reprennent tout seuls.
+
 ### Les lieux
 
 ![un lieu ouvert : adresse, saison, comment s'y rendre](images/11-lieu.jpg)
 
 Plus bas, **Lieux de pratique** : le **Nom complet**, le **Nom court** (celui des bandeaux et du pied de page), l'**Adresse**, la **Saison** et **Comment s'y rendre** (affiché sur la page Contact). Le lien vers la carte se fabrique tout seul à partir de l'adresse.
 
-## Les tarifs : « Horaires & tarifs »
+## La page Horaires & tarifs
 
-![une carte de Horaires & tarifs : intertitre, session du club, tarifs et précisions](images/12-carte-tarifs.jpg)
+**Le club → Horaires & tarifs**. Chaque carte choisit sa **Session du club** : les horaires, les lieux et les tarifs de la session arrivent alors tout seuls. Le champ **Précisions** garde le texte en plus, pour ce qui n'est pas un prix.
 
-**Le club → Horaires & tarifs**. Chaque carte choisit sa **Session du club** — les horaires et les lieux viennent alors de « Horaire des sessions » — et porte ses **Tarifs et précisions**, en texte libre.
+![une carte de Horaires & tarifs : intertitre, session du club, précisions](images/12-carte-tarifs.jpg)
 
 ## Le prix de l'accueil
 
 ![l'accueil publié, avec le tarif dans le carton d'ouverture](images/13-accueil-tarif.jpg)
 
-Le prix qui s'affiche sur l'accueil est écrit une deuxième fois : **Site & données → Accueil**, section **Carton et sections**, champ **Tarif en bref**. Quand le prix change, change-le aux deux endroits.
+La ligne de tarif de l'accueil se calcule : c'est le **Montant** et la **Durée abrégée (accueil)** du tarif de la session en cours. Rien à écrire ailleurs, le carton suit.
 
 ## Enregistrer et vérifier
 
-« save », quelques minutes, puis regarde sur le site la page concernée : l'accueil, Horaires et tarifs, le contact.
+« save », quelques minutes, puis regarde sur le site : l'accueil, la page Horaires et tarifs, le contact.
 
 ---
 
