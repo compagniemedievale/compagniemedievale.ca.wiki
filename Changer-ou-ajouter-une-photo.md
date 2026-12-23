@@ -17,11 +17,10 @@ Une photo envoyée ici est disponible partout sur le site.
 
 ## Les règles du club pour une photo
 
-- **Aucune photo de mineur**, même de loin. C'est la règle du club, sans exception.
-- **Pas de texte par-dessus une photo** : le site met les légendes sous l'image.
-- **Dans le doute, demande** au club avant de publier : une personne reconnaissable, un lieu, un moment dont tu n'es pas sûr.
+- Pas de photo de mineur.
+- Dans le doute, demande au club avant de publier : une personne reconnaissable, un lieu, un moment dont tu n'es pas sûr.
 
-Et ne supprime pas une photo de la bibliothèque : une page qui l'utilise ne pourrait plus se publier. Une photo de trop ne dérange personne.
+Et ne supprime pas une photo de la bibliothèque : une page qui l'utilise ne pourrait plus se publier. Une photo de trop n'est pas un problème.
 
 ## Utiliser une photo
 
